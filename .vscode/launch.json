@@ -1,0 +1,32 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Python: Generate Audio",
+      "type": "python",
+      "request": "launch",
+      "program": "${workspaceFolder}/python/generate_audio.py",
+      "console": "integratedTerminal",
+      "justMyCode": true
+    },
+    {
+      "name": "Python: Serial Plotter",
+      "type": "python",
+      "request": "launch",
+      "program": "${workspaceFolder}/python/serial_plotter.py",
+      "console": "integratedTerminal",
+      "justMyCode": true
+    },
+    {
+      "name": "ESP-IDF: Build & Flash (Requires Espressif Extension)",
+      "type": "espidf",
+      "request": "launch",
+      "target": "esp32",
+      "port": "COM3",
+      "idfBuildPath": "${workspaceFolder}/firmware",
+      "idfFlashArgs": "-p ${port} -b 115200",
+      "idfMonitorArgs": "-p ${port} -b 115200",
+      "preLaunchTask": "idf.build"
+    }
+  ]
+}
